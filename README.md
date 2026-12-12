@@ -291,8 +291,6 @@ $EDITOR skills/my-new-skill/SKILL.md
 # 4. open a PR
 ```
 
-Full contribution guide: [CONTRIBUTING.md](./CONTRIBUTING.md).
-
 ---
 
 ## License
